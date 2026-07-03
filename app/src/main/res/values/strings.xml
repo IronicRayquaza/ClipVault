@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClipVault</string>
+    <string name="keyboard_label">ClipVault Keyboard</string>
+    <string name="clipboard_toggle_desc">Show clipboard history</string>
+    <string name="pin_item_desc">Pin item</string>
+    <string name="delete_item_desc">Delete item</string>
+</resources>

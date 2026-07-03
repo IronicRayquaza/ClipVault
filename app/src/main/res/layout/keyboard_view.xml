@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#2B2B2B">
+
+    <!-- Top bar: clipboard toggle, mirrors Samsung keyboard's clipboard tab icon -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageButton
+            android:id="@+id/btn_clipboard_toggle"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackground"
+            android:contentDescription="@string/clipboard_toggle_desc"
+            android:src="@android:drawable/ic_menu_save" />
+    </LinearLayout>
+
+    <!-- Standard keyboard goes here (QWERTY rows) -->
+    <LinearLayout
+        android:id="@+id/standard_keyboard_container"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:orientation="vertical"
+        android:background="#1E1E1E" />
+
+    <!-- Clipboard history panel, hidden by default -->
+    <LinearLayout
+        android:id="@+id/clipboard_panel"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/clipboard_recycler"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="4dp" />
+    </LinearLayout>
+
+</LinearLayout>
